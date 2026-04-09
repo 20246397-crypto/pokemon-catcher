@@ -1,9 +1,9 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { PokemonForm } from './pokemon-form/pokemon-form';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [PokemonForm],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
